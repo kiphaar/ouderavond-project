@@ -1,0 +1,29 @@
+/* Main site styles */
+
+body {
+  background-color: #03002e;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+h1, h2 {
+  margin: 0.5rem 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 1rem;
+}
+
+a {
+  color: #147ce3;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #50228c;
+}
